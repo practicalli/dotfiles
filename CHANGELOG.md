@@ -24,6 +24,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 
 - feat(debian): ♻️ prompt to install practicalli clojure config
 - feat(makefile): 🔧 git status and rebase tasks
+- ci(zensical): ⬆️ setup-uv release 10.4.2
 
 
 ## 🔖 2026-10-02
