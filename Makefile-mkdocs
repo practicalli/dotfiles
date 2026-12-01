@@ -65,6 +65,9 @@ mkdocs-install:
 	$(info -- Install Material for MkDocs -----------)
 	source ~/.local/venv/bin/activate && pip install mkdocs-material mkdocs-callouts mkdocs-glightbox mkdocs-git-revision-date-localized-plugin mkdocs-redirects mkdocs-rss-plugin pillow cairosvg --upgrade
 
+mkdocs-uv-install:
+	uv tool install --with mkdocs-material --with mkdocs-callouts --with mkdocs-glightbox --with mkdocs-git-revision-date-localized-plugin --with mkdocs-redirects --with mkdocs-rss-plugin --with pillow --with cairosvg mkdocs
+
 docs: ## Build and run mkdocs in local server (python venv)
 	$(info -- MkDocs Local Server -------------------)
 	source ~/.local/venv/bin/activate && $(MKDOCS_SERVER)
