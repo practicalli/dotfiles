@@ -23,6 +23,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 ### Changed
 
 - feat(debian): ♻️ prompt to install practicalli clojure config
+- feat(makefile): 🔧 git status and rebase tasks
 
 
 ## 🔖 2026-10-02
