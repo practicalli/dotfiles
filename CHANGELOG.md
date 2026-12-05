@@ -66,6 +66,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 - feat(debian): 🔧 btop install script via DRA
 - build(make): 🔧 zensical tasks via uv and tool install
 - feat(debian): 🔧 add maximum mkdocs version to install script
+- feat(debian): 🔧 add `--upgrade` flag to mkdocs install script
 - feat(debian): 🔧 cljstyle install script via DRA, include in dev-tools script
 - build(make): 🔧 add git pull rebase for main branch, update git-sr task
 - feat(debian): 🔧 create tui directory and move otree config
